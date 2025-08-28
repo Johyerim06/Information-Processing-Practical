@@ -1,0 +1,25 @@
+# C 컴파일된 파일들
+*.exe
+*.o
+*.out
+*.class
+
+# Python 캐시 파일들
+__pycache__/
+*.pyc
+*.pyo
+
+# 빌드 폴더들
+build/
+Debug/
+.vscode/
+
+# 시스템 파일들
+.DS_Store
+Thumbs.db
+
+# IDE 파일들
+.vscode/
+.idea/
+*.swp
+*.swo
